@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>J.A.R.V.I.S. | Personal Assistant</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="background-grid"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      J.A.R.V.I.S.
+    </div>
+    <div class="system-status">
+      <span class="status-light"></span>
+      SYSTEM ONLINE
+    </div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="eyebrow">PERSONAL ARTIFICIAL INTELLIGENCE</p>
+      <h1>Good afternoon, <span>sir.</span></h1>
+      <p class="subtitle">All systems are waiting for your instructions.</p>
+    </section>
+
+    <section class="core-section">
+      <div class="core" id="core">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+        <div class="core-inner">
+          <div class="core-center"></div>
+        </div>
+      </div>
+
+      <p class="core-label">J.A.R.V.I.S.</p>
+      <p class="core-status" id="coreStatus">STANDBY MODE</p>
+    </section>
+
+    <section class="control-panel">
+      <div class="panel">
+        <span class="panel-label">SYSTEM</span>
+        <strong id="systemState">STANDBY</strong>
+      </div>
+
+      <div class="panel">
+        <span class="panel-label">VOICE MODULE</span>
+        <strong>NOT CONNECTED</strong>
+      </div>
+
+      <div class="panel">
+        <span class="panel-label">MEMORY</span>
+        <strong>INITIALIZING</strong>
+      </div>
+    </section>
+
+  
+<section class="activation">
+
+  <button id="activateButton">
+    INITIALIZE SYSTEM
+  </button>
+
+  <p id="message">Awaiting user authorization...</p>
+
+  <div class="conversation">
+    <p class="conversation-label">J.A.R.V.I.S. COMMUNICATION SYSTEM</p>
+
+    <div id="chatMessages">
+      <div class="jarvis-message">
+        <strong>J.A.R.V.I.S.</strong>
+        <p>Good afternoon, sir. I am waiting for your instructions.</p>
+      </div>
+    </div>
+
+    <div class="chat-input">
+      <input
+        type="text"
+        id="userInput"
+        placeholder="Write your message..."
+        autocomplete="off"
+      >
+
+      <button id="sendButton">SEND</button>
+    </div>
+
+    <button id="voiceToggle" class="voice-button">
+      🔊 VOICE: ON
+    </button>
+  </div>
+
+</section>
+
+  </main>
+
+  <footer>
+    <span>J.A.R.V.I.S. PERSONAL SYSTEM</span>
+    <span id="clock">00:00:00</span>
+    <span>VERSION 0.1.0</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
